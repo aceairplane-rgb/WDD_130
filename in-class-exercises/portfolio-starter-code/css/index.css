@@ -1,0 +1,68 @@
+/* Add your CSS here to style the photography portfolio*/
+
+/* Go here to get fonts: https://fonts.google.com/*/
+/* Select a font, and copy it's @import statement. Paste at the top of this file.*/
+
+/* Flexbox cheat sheet: https://flexbox.malven.co/*/
+
+/* em is relative to the font-size of the element*/
+
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+h1{
+    font-family: "Bolby One";
+    text-align: center;
+    font-size: 5em;
+    margin-bottom: 0;
+}
+
+h2 {
+    font-family: "Spectral";
+    text-align: center;
+    margin-top: 0;
+}
+/*before we turn on flex, we need to tell it about the children tags we want to change*/ 
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    font-family: "Spectral";
+    height: 100px;
+    align-items: center;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+}
+
+/*we're going to use flex wrap on the images*/
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.5em;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    font-weight: bolder;
+    color: blueviolet;
+}
+/*don't use hover for functionability on a page, use it only for design to avoid issues on touch screen devices*/
+
+img {
+    max-width: 250px;
+    border-radius: green;
+    
+}
+
+#img-container {
+    margin-top: 15;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    /*wrap will start wrapping when it detects an object hit a wall*/
+    gap: 15px;
+    max-height: 1500px;
+    align-content: center;
+}
+
+

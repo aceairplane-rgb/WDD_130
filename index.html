@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Homework Portal</title>
+    <style>
+        
+        
+        .card {
+            /*You can also write for margin - margin : margin: 0 25% 0 25%;   */
+            margin-left: 20px;
+            margin-right: 25px;
+            background-color: rgb(118, 112, 111);
+            border-color: black;
+            border-width: 5px; 
+            height: 200px;
+            padding: 15px;
+            border-radius: 25px;
+            box-shadow: 5px 10px #F667
+        }
+        h1 {
+            text-align: center;
+            color: salmon;
+            font-size: 65px;
+            background-color: bisque;
+            font-weight: 200;
+            margin-top: 0;
+            padding-left: 10px;
+            grid-column-start: 1;
+            grid-column-end: 3;
+            /*border-radius: 25px;
+            box-shadow: 5px 10px #F667*/
+        }
+        h2 {
+            color: blueviolet;
+
+        }
+        
+        #in-class-exercise-heading {
+            color:green;
+        }
+        
+        ul {
+            padding-left: 0px;
+            color:goldenrod;
+        }
+
+        #card-container{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 25% 75%;
+            justify-items: center;
+            justify-content: center;
+/*            grid-template-columns:500px 500px;
+            grid-template-rows: 200px;*/
+        }
+        
+        header{
+            grid-column-start: 1;
+            grid-column-end: 3;
+        }
+
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-size: 28px;
+        }
+
+        nav a:hover{
+            color: rebeccapurple;
+            font-size: 30px;
+        }
+
+
+    </style>
+
+</head>
+<body>
+    <div id="card-container">
+    <header>
+        <h1>Briana Jones WWD130 Homework</h1>
+        <nav>
+            <a href = "#">Home</a>
+            <a href = "#">Projects</a>            
+            <a href = "#">Homework</a>
+            <a href = "#">Contact</a>
+            <a href = "#">About me</a>            
+        </nav>
+    </header>
+
+        <div class = 'card'>
+            <h2 id="in-class-exercises/">In-Class Exercises</h2>
+            <ul>
+                <li>
+                    <a href = "in-class-exercises/basics.html" target="_blank"> Week 1: HTML Basics</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <ul>
+                <li>
+                    <a href = "wwr/site-plan-rafting.css" target="_blank">Whitewater css code</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>White Water Rafting</h2>
+            
+            <ul>
+                <li>
+                    <a href = "wwr/site-plan-rafting.html" target="_blank"> White Water Rafting Website</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
+

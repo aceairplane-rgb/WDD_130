@@ -1,0 +1,110 @@
+<body>
+    <div id="content">
+        #width{
+            width:1600px;
+            margin: 0 auto
+        }
+
+        #nav a{
+            text-align: center;
+            color: violet;
+            text-decoration: none;
+            background-color: aqua;
+        }
+        #nav a{
+            color:honeydew;
+        }
+        
+        
+        #hero-msg h1{
+            text-align: center;
+        } 
+        
+        #hero-msg h4{
+            text-align: center;
+            color:bisque;
+        }
+
+        #.button-box{
+            text-align: center;
+        }
+        
+        #main section{
+            text-align: center;
+        }
+     
+
+    </div>
+
+    <div>
+        <section class="rapids-card">
+            <img class="card-img" src="images/rapids.jpg" alt="rafting boat">
+            <img class="icon" src="images/oars.png" alt="oars icon">
+            <h2>Rapids</h2>
+        </section>
+        <div id="background"></div> 
+        <img class="mountains" src="images/mountains.jpg" alt="Misty mountains">
+        <section class="msg">
+            <h2>More Than Just The Thrill</h2>
+            <p>Enjoy the breathtaking scenery. From valleys, meadows, canyons, and high peaks; it's way more than just the rapids. It's a great way to get away from it all and relax amongst all the beauty of the great outdoors. </p>
+            <a class='join' href="rivers.html">Join Us</a>
+        </section>
+    </div>
+
+
+
+    <div>
+    <section class="rapids-card">
+        <img class="card-img" src="images/rapids.jpg" alt="rafting boat">
+        <img class="icon" src="images/oars.png" alt="oars icon">
+        <h2>Rapids</h2>
+    </section>
+    <div id="background"></div> 
+
+    #background{
+        height: 725px;
+    }
+
+        <img class="mountains" src="images/mountains.jpg" alt="Misty mountains">
+    <section class="msg">
+        <h2>More Than Just The Thrill</h2>
+        <p>Enjoy the breathtaking scenery. From valleys, meadows, canyons, and high peaks; it's way more than just the rapids. It's a great way to get away from it all and relax amongst all the beauty of the great outdoors. </p>
+        <a class='join' href="rivers.html">Join Us</a>
+    </section
+    </div>  
+
+    <div id="background">
+    #background {
+        height: 725px;
+        
+    }
+    </div>
+
+    <div>
+
+        <header>
+        
+    . . .
+        </footer>
+        #footer a{
+            background-color: aqua;
+            color: green;
+            text-decoration: none;
+            text-align: center;
+        }   
+
+        #footer p{
+            font-size: 1.2em;
+            background-color: springgreen;
+            color:aqua;
+
+        }
+        #footer p a:hover {
+            background-color:gold;
+            text-decoration: underline;
+            color:aqua;
+
+        }
+
+    </div>
+</body>
